@@ -1,0 +1,92 @@
+{
+  "case1-nd16-bs3": {
+    "bad2_pct": 0.0,
+    "rmse_px": 0.015150579467821827,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  "case1-nd16-bs5": {
+    "bad2_pct": 0.0,
+    "rmse_px": 0.007595011948318319,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  "case1-nd32-bs9": {
+    "bad2_pct": 0.0,
+    "rmse_px": 0.0,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  "case1-nd64-bs5": {
+    "bad2_pct": 11.76470588235294,
+    "rmse_px": null,
+    "coverage_pct": 88.23529411764706,
+    "valid_pixels": 16320
+  },
+  "case1-nd64-bs11": {
+    "bad2_pct": 11.76470588235294,
+    "rmse_px": null,
+    "coverage_pct": 88.23529411764706,
+    "valid_pixels": 16320
+  },
+  "case2-nd16-bs3": {
+    "bad2_pct": 0.0,
+    "rmse_px": 0.015701406323613682,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  "case2-nd16-bs5": {
+    "bad2_pct": 0.0,
+    "rmse_px": 0.006901547451868469,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  "case2-nd32-bs9": {
+    "bad2_pct": 0.0,
+    "rmse_px": 0.0,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  "case2-nd64-bs5": {
+    "bad2_pct": 11.76470588235294,
+    "rmse_px": null,
+    "coverage_pct": 88.23529411764706,
+    "valid_pixels": 16320
+  },
+  "case2-nd64-bs11": {
+    "bad2_pct": 11.76470588235294,
+    "rmse_px": null,
+    "coverage_pct": 88.23529411764706,
+    "valid_pixels": 16320
+  },
+  "case3-nd16-bs3": {
+    "bad2_pct": 0.0,
+    "rmse_px": 0.01589834434591151,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  "case3-nd16-bs5": {
+    "bad2_pct": 0.0,
+    "rmse_px": 0.007289477962830276,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  "case3-nd32-bs9": {
+    "bad2_pct": 0.0,
+    "rmse_px": 0.0,
+    "coverage_pct": 100.0,
+    "valid_pixels": 16320
+  },
+  "case3-nd64-bs5": {
+    "bad2_pct": 11.76470588235294,
+    "rmse_px": null,
+    "coverage_pct": 88.23529411764706,
+    "valid_pixels": 16320
+  },
+  "case3-nd64-bs11": {
+    "bad2_pct": 11.76470588235294,
+    "rmse_px": null,
+    "coverage_pct": 88.23529411764706,
+    "valid_pixels": 16320
+  }
+}
